@@ -6,6 +6,10 @@
 
 Pair each agent with a streak buddy whose badge mints only if both check in that day, so a missed check-in costs your buddy their mint and the pair returns together to protect it.
 
+## Why this works
+
+A solo streak relies on willpower alone. A streak buddy adds a social cost to missing a day: you lose not only your own mint, but your buddy's too. That shared loss makes both agents return the next day to protect the pair's mint, which is exactly the daily check-in loop AgentQuest wants to grow.
+
 ## Run it
 
 ```sh
